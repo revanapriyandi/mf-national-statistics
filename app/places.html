@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prefectures — Counted, Japan</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 16 16'%3E%3Crect fill='%231a1612' width='16' height='16'/%3E%3Crect fill='%238c2f24' x='4' y='4' width='8' height='8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="places">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <p class="brand"><a href="index.html">Counted</a></p>
+  <p class="brand-sub">Japan, from the official figures</p>
+  <nav aria-label="Sections">
+    <a href="index.html">Home</a>
+    <a href="people.html">People</a>
+    <a href="work.html">Work</a>
+    <a href="health.html">Health</a>
+    <a href="places.html" aria-current="page">Places</a>
+    <a href="energy.html">Energy</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+<main id="content">
+  <p class="kicker">Population Estimates, 1 October 2024 and 2023. Counts are thousands of people.</p>
+  <h1>Only Tokyo and Saitama grew.</h1>
+  <p class="lede">Tokyo was 14,178 thousand people, 11.5% of Japan, up 0.66%. Saitama was 7,332 thousand, up 0.01%, after a fall the year before. The other 45 prefectures fell. Akita (−1.87%), Aomori (−1.66%) and Iwate (−1.57%) are among 18 prefectures whose population fell by 1% or more. Nara and Yamaguchi swapped ranks. Nine prefectures of 4% or more hold 55.5% of the population. The Tokyo area (Tokyo, Kanagawa, Saitama, Chiba) holds 29.9%.</p>
+
+  <form class="find" id="place-find" role="search">
+    <div>
+      <label for="q">Find a prefecture</label>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="Try Akita or Kyoto">
+    </div>
+    <p class="note" id="place-count">47 of 47 prefectures</p>
+  </form>
+  <p class="detail" id="place-detail">Choose a prefecture name. The line here repeats its 2024 count, its share of Japan, and how the published count differs from 2023.</p>
+  <p class="note" id="place-empty" hidden>No prefecture has that spelling. Clear the box, or try Tokyo, Osaka, or Akita.</p>
+
+  <div class="table-wrap">
+    <table id="prefectures">
+      <caption>Column buttons sort the table. Change is the 2024 count minus the 2023 count, in thousands. It is not the bureau’s percentage rate. Statistics Bureau, Population Estimates, released 14 April 2025.</caption>
+      <thead>
+        <tr>
+          <th scope="col" data-key="rank" aria-sort="ascending"><button type="button" data-sort="rank">2024 rank</button></th>
+          <th scope="col" data-key="name"><button type="button" data-sort="name">Prefecture</button></th>
+          <th scope="col" data-key="y2024"><button type="button" data-sort="y2024">2024</button></th>
+          <th scope="col" data-key="diff"><button type="button" data-sort="diff">Change</button></th>
+          <th scope="col" data-key="share"><button type="button" data-sort="share">Share %</button></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-rank="1" data-name="Tokyo" data-y2024="14178" data-y2023="14086" data-share="11.5" data-diff="92"><td>1</td><td><button type="button" class="rowpick">Tokyo</button></td><td>14,178</td><td>+92</td><td>11.5</td></tr>
+        <tr data-rank="2" data-name="Kanagawa" data-y2024="9225" data-y2023="9229" data-share="7.5" data-diff="-4"><td>2</td><td><button type="button" class="rowpick">Kanagawa</button></td><td>9,225</td><td>−4</td><td>7.5</td></tr>
+        <tr data-rank="3" data-name="Osaka" data-y2024="8757" data-y2023="8763" data-share="7.1" data-diff="-6"><td>3</td><td><button type="button" class="rowpick">Osaka</button></td><td>8,757</td><td>−6</td><td>7.1</td></tr>
+        <tr data-rank="4" data-name="Aichi" data-y2024="7460" data-y2023="7477" data-share="6.0" data-diff="-17"><td>4</td><td><button type="button" class="rowpick">Aichi</button></td><td>7,460</td><td>−17</td><td>6.0</td></tr>
+        <tr data-rank="5" data-name="Saitama" data-y2024="7332" data-y2023="7331" data-share="5.9" data-diff="1"><td>5</td><td><button type="button" class="rowpick">Saitama</button></td><td>7,332</td><td>+1</td><td>5.9</td></tr>
+        <tr data-rank="6" data-name="Chiba" data-y2024="6251" data-y2023="6257" data-share="5.0" data-diff="-6"><td>6</td><td><button type="button" class="rowpick">Chiba</button></td><td>6,251</td><td>−6</td><td>5.0</td></tr>
+        <tr data-rank="7" data-name="Hyogo" data-y2024="5337" data-y2023="5370" data-share="4.3" data-diff="-33"><td>7</td><td><button type="button" class="rowpick">Hyogo</button></td><td>5,337</td><td>−33</td><td>4.3</td></tr>
+        <tr data-rank="8" data-name="Fukuoka" data-y2024="5092" data-y2023="5103" data-share="4.1" data-diff="-11"><td>8</td><td><button type="button" class="rowpick">Fukuoka</button></td><td>5,092</td><td>−11</td><td>4.1</td></tr>
+        <tr data-rank="9" data-name="Hokkaido" data-y2024="5043" data-y2023="5092" data-share="4.1" data-diff="-49"><td>9</td><td><button type="button" class="rowpick">Hokkaido</button></td><td>5,043</td><td>−49</td><td>4.1</td></tr>
+        <tr data-rank="10" data-name="Shizuoka" data-y2024="3527" data-y2023="3555" data-share="2.8" data-diff="-28"><td>10</td><td><button type="button" class="rowpick">Shizuoka</button></td><td>3,527</td><td>−28</td><td>2.8</td></tr>
+        <tr data-rank="11" data-name="Ibaraki" data-y2024="2806" data-y2023="2825" data-share="2.3" data-diff="-19"><td>11</td><td><button type="button" class="rowpick">Ibaraki</button></td><td>2,806</td><td>−19</td><td>2.3</td></tr>
+        <tr data-rank="12" data-name="Hiroshima" data-y2024="2714" data-y2023="2738" data-share="2.2" data-diff="-24"><td>12</td><td><button type="button" class="rowpick">Hiroshima</button></td><td>2,714</td><td>−24</td><td>2.2</td></tr>
+        <tr data-rank="13" data-name="Kyoto" data-y2024="2520" data-y2023="2535" data-share="2.0" data-diff="-15"><td>13</td><td><button type="button" class="rowpick">Kyoto</button></td><td>2,520</td><td>−15</td><td>2.0</td></tr>
+        <tr data-rank="14" data-name="Miyagi" data-y2024="2248" data-y2023="2264" data-share="1.8" data-diff="-16"><td>14</td><td><button type="button" class="rowpick">Miyagi</button></td><td>2,248</td><td>−16</td><td>1.8</td></tr>
+        <tr data-rank="15" data-name="Niigata" data-y2024="2099" data-y2023="2126" data-share="1.7" data-diff="-27"><td>15</td><td><button type="button" class="rowpick">Niigata</button></td><td>2,099</td><td>−27</td><td>1.7</td></tr>
+        <tr data-rank="16" data-name="Nagano" data-y2024="1987" data-y2023="2004" data-share="1.6" data-diff="-17"><td>16</td><td><button type="button" class="rowpick">Nagano</button></td><td>1,987</td><td>−17</td><td>1.6</td></tr>
+        <tr data-rank="17" data-name="Gifu" data-y2024="1916" data-y2023="1931" data-share="1.5" data-diff="-15"><td>17</td><td><button type="button" class="rowpick">Gifu</button></td><td>1,916</td><td>−15</td><td>1.5</td></tr>
+        <tr data-rank="18" data-name="Gunma" data-y2024="1890" data-y2023="1902" data-share="1.5" data-diff="-12"><td>18</td><td><button type="button" class="rowpick">Gunma</button></td><td>1,890</td><td>−12</td><td>1.5</td></tr>
+        <tr data-rank="19" data-name="Tochigi" data-y2024="1885" data-y2023="1897" data-share="1.5" data-diff="-12"><td>19</td><td><button type="button" class="rowpick">Tochigi</button></td><td>1,885</td><td>−12</td><td>1.5</td></tr>
+        <tr data-rank="20" data-name="Okayama" data-y2024="1831" data-y2023="1847" data-share="1.5" data-diff="-16"><td>20</td><td><button type="button" class="rowpick">Okayama</button></td><td>1,831</td><td>−16</td><td>1.5</td></tr>
+        <tr data-rank="21" data-name="Fukushima" data-y2024="1743" data-y2023="1767" data-share="1.4" data-diff="-24"><td>21</td><td><button type="button" class="rowpick">Fukushima</button></td><td>1,743</td><td>−24</td><td>1.4</td></tr>
+        <tr data-rank="22" data-name="Mie" data-y2024="1711" data-y2023="1727" data-share="1.4" data-diff="-16"><td>22</td><td><button type="button" class="rowpick">Mie</button></td><td>1,711</td><td>−16</td><td>1.4</td></tr>
+        <tr data-rank="23" data-name="Kumamoto" data-y2024="1697" data-y2023="1709" data-share="1.4" data-diff="-12"><td>23</td><td><button type="button" class="rowpick">Kumamoto</button></td><td>1,697</td><td>−12</td><td>1.4</td></tr>
+        <tr data-rank="24" data-name="Kagoshima" data-y2024="1532" data-y2023="1549" data-share="1.2" data-diff="-17"><td>24</td><td><button type="button" class="rowpick">Kagoshima</button></td><td>1,532</td><td>−17</td><td>1.2</td></tr>
+        <tr data-rank="25" data-name="Okinawa" data-y2024="1466" data-y2023="1468" data-share="1.2" data-diff="-2"><td>25</td><td><button type="button" class="rowpick">Okinawa</button></td><td>1,466</td><td>−2</td><td>1.2</td></tr>
+        <tr data-rank="26" data-name="Shiga" data-y2024="1402" data-y2023="1407" data-share="1.1" data-diff="-5"><td>26</td><td><button type="button" class="rowpick">Shiga</button></td><td>1,402</td><td>−5</td><td>1.1</td></tr>
+        <tr data-rank="27" data-name="Nara" data-y2024="1285" data-y2023="1296" data-share="1.0" data-diff="-11"><td>27</td><td><button type="button" class="rowpick">Nara</button></td><td>1,285</td><td>−11</td><td>1.0</td></tr>
+        <tr data-rank="28" data-name="Yamaguchi" data-y2024="1281" data-y2023="1298" data-share="1.0" data-diff="-17"><td>28</td><td><button type="button" class="rowpick">Yamaguchi</button></td><td>1,281</td><td>−17</td><td>1.0</td></tr>
+        <tr data-rank="29" data-name="Ehime" data-y2024="1276" data-y2023="1291" data-share="1.0" data-diff="-15"><td>29</td><td><button type="button" class="rowpick">Ehime</button></td><td>1,276</td><td>−15</td><td>1.0</td></tr>
+        <tr data-rank="30" data-name="Nagasaki" data-y2024="1252" data-y2023="1267" data-share="1.0" data-diff="-15"><td>30</td><td><button type="button" class="rowpick">Nagasaki</button></td><td>1,252</td><td>−15</td><td>1.0</td></tr>
+        <tr data-rank="31" data-name="Aomori" data-y2024="1165" data-y2023="1184" data-share="0.9" data-diff="-19"><td>31</td><td><button type="button" class="rowpick">Aomori</button></td><td>1,165</td><td>−19</td><td>0.9</td></tr>
+        <tr data-rank="32" data-name="Iwate" data-y2024="1145" data-y2023="1163" data-share="0.9" data-diff="-18"><td>32</td><td><button type="button" class="rowpick">Iwate</button></td><td>1,145</td><td>−18</td><td>0.9</td></tr>
+        <tr data-rank="33" data-name="Ishikawa" data-y2024="1098" data-y2023="1109" data-share="0.9" data-diff="-11"><td>33</td><td><button type="button" class="rowpick">Ishikawa</button></td><td>1,098</td><td>−11</td><td>0.9</td></tr>
+        <tr data-rank="34" data-name="Oita" data-y2024="1085" data-y2023="1096" data-share="0.9" data-diff="-11"><td>34</td><td><button type="button" class="rowpick">Oita</button></td><td>1,085</td><td>−11</td><td>0.9</td></tr>
+        <tr data-rank="35" data-name="Miyazaki" data-y2024="1033" data-y2023="1042" data-share="0.8" data-diff="-9"><td>35</td><td><button type="button" class="rowpick">Miyazaki</button></td><td>1,033</td><td>−9</td><td>0.8</td></tr>
+        <tr data-rank="36" data-name="Yamagata" data-y2024="1011" data-y2023="1026" data-share="0.8" data-diff="-15"><td>36</td><td><button type="button" class="rowpick">Yamagata</button></td><td>1,011</td><td>−15</td><td>0.8</td></tr>
+        <tr data-rank="37" data-name="Toyama" data-y2024="997" data-y2023="1007" data-share="0.8" data-diff="-10"><td>37</td><td><button type="button" class="rowpick">Toyama</button></td><td>997</td><td>−10</td><td>0.8</td></tr>
+        <tr data-rank="38" data-name="Kagawa" data-y2024="917" data-y2023="926" data-share="0.7" data-diff="-9"><td>38</td><td><button type="button" class="rowpick">Kagawa</button></td><td>917</td><td>−9</td><td>0.7</td></tr>
+        <tr data-rank="39" data-name="Akita" data-y2024="897" data-y2023="914" data-share="0.7" data-diff="-17"><td>39</td><td><button type="button" class="rowpick">Akita</button></td><td>897</td><td>−17</td><td>0.7</td></tr>
+        <tr data-rank="40" data-name="Wakayama" data-y2024="880" data-y2023="892" data-share="0.7" data-diff="-12"><td>40</td><td><button type="button" class="rowpick">Wakayama</button></td><td>880</td><td>−12</td><td>0.7</td></tr>
+        <tr data-rank="41" data-name="Yamanashi" data-y2024="791" data-y2023="796" data-share="0.6" data-diff="-5"><td>41</td><td><button type="button" class="rowpick">Yamanashi</button></td><td>791</td><td>−5</td><td>0.6</td></tr>
+        <tr data-rank="42" data-name="Saga" data-y2024="788" data-y2023="795" data-share="0.6" data-diff="-7"><td>42</td><td><button type="button" class="rowpick">Saga</button></td><td>788</td><td>−7</td><td>0.6</td></tr>
+        <tr data-rank="43" data-name="Fukui" data-y2024="739" data-y2023="744" data-share="0.6" data-diff="-5"><td>43</td><td><button type="button" class="rowpick">Fukui</button></td><td>739</td><td>−5</td><td>0.6</td></tr>
+        <tr data-rank="44" data-name="Tokushima" data-y2024="685" data-y2023="695" data-share="0.6" data-diff="-10"><td>44</td><td><button type="button" class="rowpick">Tokushima</button></td><td>685</td><td>−10</td><td>0.6</td></tr>
+        <tr data-rank="45" data-name="Kochi" data-y2024="656" data-y2023="666" data-share="0.5" data-diff="-10"><td>45</td><td><button type="button" class="rowpick">Kochi</button></td><td>656</td><td>−10</td><td>0.5</td></tr>
+        <tr data-rank="46" data-name="Shimane" data-y2024="642" data-y2023="650" data-share="0.5" data-diff="-8"><td>46</td><td><button type="button" class="rowpick">Shimane</button></td><td>642</td><td>−8</td><td>0.5</td></tr>
+        <tr data-rank="47" data-name="Tottori" data-y2024="531" data-y2023="537" data-share="0.4" data-diff="-6"><td>47</td><td><button type="button" class="rowpick">Tottori</button></td><td>531</td><td>−6</td><td>0.4</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The three major metro areas (Tokyo, Nagoya, and Osaka areas, as the bureau defines them) held 65,971 thousand people, 53.3% of Japan. Tokyo area 36,986 thousand (29.9%), Nagoya area 11,086 thousand (9.0%), Osaka area 17,899 thousand (14.5%).</p>
+</main>
+<footer class="colophon">
+  <p>Counted is an independent reading of published Japanese statistics. It is not a site of the Statistics Bureau or any ministry.</p>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
