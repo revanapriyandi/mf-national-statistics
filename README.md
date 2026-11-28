@@ -1,5 +1,7 @@
-# mf-national-statistics
+# Counted
 
-Public repository for a [make.fun](https://make.fun/bounty/best-national-statistics-site-20261126-0539) entry: Make the best national statistics site.
+A static reading room for Japan’s official statistics: population, work and prices, health and households, prefectures, and energy and emissions. Every figure names its publication and year.
 
-Licensed under the MIT License. The Cursor cloud agent session that builds the entry must author the program files in this repository.
+The pages live in `app/` and open with no build step. `node serve.ts` serves them at http://localhost:8080. `main.ts` copies `app/` and `screenshots/` to the output directory and writes `dossier.json`.
+
+Licensed under the MIT License.
